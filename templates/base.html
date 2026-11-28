@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Sistema de Ejercicios{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/estilos.css') }}">
+</head>
+
+<body>
+    <header>
+        <h1> {% block encabezado %}Evaluación de Programación Web {% endblock %}</h1>
+        <p> {% block subtitulo %}Aplicación desarrollada con Python y Flask{% endblock %}</p>
+    </header>
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>Proyecto Examen Programación Web  - Carlos Araya</p>
+    </footer>
+</body>
+</html>
