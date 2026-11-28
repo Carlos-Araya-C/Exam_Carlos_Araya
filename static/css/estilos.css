@@ -1,0 +1,111 @@
+/* Estilos Generales */
+body{
+    font-family:Arial, sans-serif;
+    background-color:#174B45;
+    margin:0;
+    padding:0;
+    text-align:center;
+    color:#F5F1E8;
+}
+
+/* Encabezado */
+
+header{
+    background-color:#103B36;
+    color:#F5F1E8;
+    padding: 25px;
+    border-bottom: 4px solid #C99A32;
+}
+
+/* Contenido Principal */
+
+main{
+    margin: 40px auto;
+    width: 80%;
+    max-width: 600px;
+    background-color: #F5F1E8;
+    color: #174B45;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow:0 5px 18px rgba(0, 0, 0, 0.30);
+}
+
+/* Botones*/
+button, .boton {
+    display: inline-block;
+    background-color: #F28C28;
+    color: #FFFFFF;
+    padding:15px 25px;
+    margin: 12px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight:bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Segundo color para los botones*/
+
+.boton:nth-of-type(2){
+    background-color:#C99A32;
+    color: #173F3A;
+}
+
+/*Efecto al pasar el ratón*/
+button:hover, .boton:hover{
+    background-color:#D96F16;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.20);
+}
+
+/*Campos de Formularios*/
+input{
+    width: 90%;
+    padding:12px;
+    margin:8px 0 18px;
+    border:2px solid #C9D5CF;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color:#FFFFFF;
+    color: #174B45;
+}
+
+/* Efecto al solucionar un campo*/
+
+input:focus {
+    outline: none;
+    border-color: #F28C28;
+    box-shadow: 0 0 5px rgba(242, 140, 40, 0.4);
+}
+
+/*Etiquetas*/
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    color: #174B45;
+    margin-top: 8px;
+}
+
+/* Pie de Página*/
+
+footer{
+    color: #E4E8D9;
+    padding: 15px;
+}
+
+/*Resultados*/
+
+.resultado{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #174B45;
+    background-color:#E4E8D9;
+    padding:15px;
+    border-radius:8px;
+}
